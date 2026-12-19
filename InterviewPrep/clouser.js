@@ -16,6 +16,17 @@ function greeting(name) {
 let userName = greeting("Rajeev");
 userName();
 
+function printName(userName) {
+  function print() {
+    console.log(`Hello ${userName}`);
+  }
+
+  return print;
+}
+
+let name = printName("Rajeev");
+name();
+
 function counter(num1, num2) {
   function sum() {
     return num1 + num2;
