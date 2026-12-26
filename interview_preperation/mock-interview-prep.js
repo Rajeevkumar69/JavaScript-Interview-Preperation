@@ -48,3 +48,11 @@ const names = ['Alice', "Amanda", 'Bob', 'Charlie', 'Cigu', 'David', 'Eve'];
 
 let groupByFirstLetter = Object.groupBy(names, name => name[0])
 console.log(groupByFirstLetter);
+
+// Map is use to transform the data suppose we have an array / object & want to loop over all the data & add +2 So in this case we can use map operator
+
+// filter is use to filter out or get the all satisfied conditioned data. It return an array
+
+// find:- it return the 1st element which satisfy the condition
+
+
