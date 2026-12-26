@@ -56,3 +56,10 @@ console.log(groupByFirstLetter);
 // find:- it return the 1st element which satisfy the condition
 
 
+// Practical of callback, promise, async/await , clousers, splice-slice, normal & arrow function
+// call, apply & bind
+
+const str = "Rajeev_Kumar";
+
+let result = str.replace('_', " ").toUpperCase();
+console.log(result);
