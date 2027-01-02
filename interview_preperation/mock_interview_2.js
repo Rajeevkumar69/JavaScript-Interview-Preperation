@@ -16,3 +16,15 @@ const user = {
 
 const { name, role, address: { city } } = user;
 console.log(name);
+
+// how do you read the textbox value on button click
+
+<div class="mb-3">
+     <textarea class="form-control" id="textbox" rows="3"></textarea>
+     <button onclick="getData('textbox')">Get Data</button>
+</div>
+
+function getData(elementId) {
+     let elementId = document.getElementById(elementId);
+     console.log(elementId.value)
+}
