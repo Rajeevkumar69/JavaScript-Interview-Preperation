@@ -11,6 +11,8 @@ Callback:- call back it's a function that is passed as an argument to another fu
            we're not exactly sure when these processes are going to complete by using a callback 
            we can ensure that a function executes after these processes are complete and not before accidentally 
            all we're doing is using callback
+
+           bro code
 */
 function add(a, b, cb) {
      let result = a + b;
